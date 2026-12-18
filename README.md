@@ -20,7 +20,7 @@ I'm a global B2B and B2C marketing leader with 15+ years of experience working a
 
 I use GitHub to explore new ideas, experiment with emerging technologies and develop projects that interest me, both professionally and personally.
 
-- **ExpeditionOS+** | Exploring the application of technology and AI to expedition planning.
+- **[ExpeditionOS+](https://expeditionos.io/)**| Exploring the application of technology and AI to expedition planning.
 - **[The Consulate Palma](https://theconsulatepalma.es)** | Website development for an English language school in Palma de Mallorca, Spain.
 
 ### 🌍 Beyond Work
